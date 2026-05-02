@@ -1,0 +1,30 @@
+### Java ###
+*.class
+*.jar
+*.war
+target/
+
+### Maven ###
+.mvn/
+mvnw
+mvnw.cmd
+
+### IDE ###
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+### Node ###
+expense-tracker-ui/node_modules/
+expense-tracker-ui/build/
+expense-tracker-ui/.env.local
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Logs ###
+*.log
